@@ -1,0 +1,8 @@
+{
+  "appId": "io.github.ihowi2.roborails",
+  "appName": "Robo Rails",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#101827"
+  }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<title>Robo Rails</title>
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="ui">
+  <div id="loading" class="screen show">
+    <div class="logo"><span>ROBO</span><span>RAILS</span></div>
+    <div class="bar"><i id="loadbar"></i></div>
+  </div>
+
+  <div id="menu" class="screen">
+    <div class="top">
+      <div class="pill"><i class="coin"></i><b id="m-coins">0</b></div>
+      <div class="pill"><span data-t="best"></span><b id="m-best">0</b></div>
+    </div>
+    <div class="logo"><span>ROBO</span><span>RAILS</span></div>
+    <div class="spacer"></div>
+    <button class="btn big" data-act="play" data-t="play"></button>
+    <div class="row">
+      <button class="btn alt" data-act="shop" data-t="shop"></button>
+      <button class="btn alt" data-act="settings" data-t="settings"></button>
+    </div>
+  </div>
+
+  <div id="hud">
+    <button class="pausebtn" data-act="pause" aria-label="pause"><i></i><i></i></button>
+    <div class="stats">
+      <div class="score"><b id="h-score">0</b><em id="h-mult">x1</em></div>
+      <div class="pill small"><i class="coin"></i><b id="h-coins">0</b></div>
+    </div>
+    <div id="powers"></div>
+    <div id="hint"></div>
+    <div id="count"></div>
+  </div>
+
+  <div id="pause" class="screen dim">
+    <h2 data-t="paused"></h2>
+    <button class="btn big" data-act="resume" data-t="resume"></button>
+    <button class="btn alt" data-act="again" data-t="restart"></button>
+    <button class="btn alt" data-act="menu" data-t="menu"></button>
+  </div>
+
+  <div id="over" class="screen dim">
+    <h2 id="o-title"></h2>
+    <div id="o-new" class="badge" data-t="newBest"></div>
+    <div class="panel">
+      <div class="line"><span data-t="score"></span><b id="o-score">0</b></div>
+      <div class="line"><span data-t="best"></span><b id="o-best">0</b></div>
+      <div class="line"><span data-t="coins"></span><b><i class="coin"></i><span id="o-coins">0</span></b></div>
+    </div>
+    <button class="btn cy" id="o-revive" data-act="revive"></button>
+    <button class="btn big" data-act="again" data-t="again"></button>
+    <button class="btn alt" data-act="menu" data-t="menu"></button>
+  </div>
+
+  <div id="shop" class="screen dim">
+    <div class="top">
+      <button class="btn sm alt" data-act="back" data-t="back"></button>
+      <div class="pill"><i class="coin"></i><b id="s-coins">0</b></div>
+    </div>
+    <h2 data-t="shop"></h2>
+    <div class="tabs">
+      <button class="tab" data-act="tab" data-arg="skins" data-t="skins"></button>
+      <button class="tab" data-act="tab" data-arg="up" data-t="upgrades"></button>
+    </div>
+    <div id="shop-list" class="list"></div>
+  </div>
+
+  <div id="settings" class="screen dim">
+    <h2 data-t="settings"></h2>
+    <div id="set-list" class="list short"></div>
+    <button class="btn alt" data-act="back" data-t="back"></button>
+  </div>
+
+  <div id="toast"></div>
+  <pre id="dbg"></pre>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

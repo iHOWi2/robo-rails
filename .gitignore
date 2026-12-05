@@ -1,0 +1,8 @@
+node_modules/
+dist/
+android/
+out/
+assets/logo.png
+assets/logo-dark.png
+public/models/*.glb
+.DS_Store
